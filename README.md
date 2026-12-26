@@ -23,3 +23,5 @@ Node 18+, no dependencies, no API key, no network request.
 Demo only. Sample data is fictionalized portfolio text, no real personal data is processed or stored. Suggestions never authorize inventing experience, credentials, clients, or results. This is not an ATS, not a hiring decision tool, and not a guarantee of interview or employment. Production version would need PDF parsing, larger skill taxonomy, access control, privacy retention rules, and human review.
 
 Built with AI assistance, disclosed.
+---
+Built AI-assisted, then reviewed and tested by Indra Setiawan, Setia Digital, Banyuwangi, Indonesia. Portfolio sample with fictional data only, not client work. 5 of 5 tests passed.
