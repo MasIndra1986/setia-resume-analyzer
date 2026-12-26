@@ -1,0 +1,1 @@
+{"description":"Setia Digital AI Resume Analyzer portfolio sample, local and zero cost","engines":{"node":">=18"},"name":"setia-resume-analyzer-sample","private":true,"scripts":{"demo":"node demo.js","test":"node --test"},"version":"0.1.0"}
